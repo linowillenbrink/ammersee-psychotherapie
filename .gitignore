@@ -2,3 +2,5 @@ _site
 .sass-cache
 .jekyll-metadata
 Gemfile.lock
+Text_auf_alter_Website.txt
+.DS_Store

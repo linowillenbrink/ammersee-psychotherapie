@@ -1,9 +1,11 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
-    url: /about/
+  - title: "Start"
+    url: /
+  - title: "Über mich"
+    url: /ueber-mich/
+  - title: "Behandlungsangebot"
+    url: /behandlungsangebot/
+  - title: "Kosten"
+    url: /kosten/
+  - title: "Kontakt"
+    url: /kontakt/

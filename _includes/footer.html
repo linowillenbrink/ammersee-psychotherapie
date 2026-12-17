@@ -1,0 +1,17 @@
+{% comment %}
+  Eigene Fußzeile: ohne RSS-Feed, ohne Symbole und ohne "Folgen:".
+  Die Links kommen aus _config.yml (footer: links:).
+{% endcomment %}
+{% if site.footer.links %}
+<div class="page__footer-follow">
+  <ul class="social-icons">
+    {% for link in site.footer.links %}
+      {% if link.label and link.url %}
+        <li><a href="{{ link.url | relative_url }}">{{ link.label | escape_once | strip }}</a></li>
+      {% endif %}
+    {% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+<div class="page__footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.title | escape_once | strip }}</div>

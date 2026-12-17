@@ -1,0 +1,35 @@
+# ============================================================
+# ZENTRALE ANGABEN ZUR PRAXIS
+# Hier alle Platzhalter in [ECKIGEN KLAMMERN] durch die echten
+# Angaben ersetzen (die Klammern dabei mitlöschen).
+# Diese Werte erscheinen automatisch auf allen Seiten.
+# Alle weiteren Platzhalter in den Seiten findest du mit der
+# VSCode-Suche (Cmd+Shift+F) nach:  TODO
+# ============================================================
+
+name: "Gerhard Scholz-Willenbrink"
+berufsbezeichnung: "Psychologischer Psychotherapeut"
+
+# Adresse der Praxis
+strasse: "[STRASSE UND HAUSNUMMER]"
+plz_ort: "[PLZ ORT]"
+
+# Telefon: einmal lesbar, einmal ohne Leerzeichen mit Ländervorwahl (für den Anruf-Link auf dem Handy)
+telefon: "[TELEFONNUMMER, z.B. 08xx 123456]"
+telefon_link: "[+49 ohne Leerzeichen, z.B. +49801234567]"
+
+email: "[E-MAIL-ADRESSE]"
+
+# Wann ist man telefonisch erreichbar? (mehrere Zeilen möglich)
+erreichbarkeit: "[z.B. Montag bis Freitag, 17:00 bis 19:00 Uhr. Außerhalb dieser Zeiten bitte auf den Anrufbeantworter sprechen, ich rufe zurück.]"
+
+# Link zu deinem Google-Maps-Eintrag (in Google Maps: Teilen -> Link kopieren)
+google_maps_link: "[GOOGLE-MAPS-LINK]"
+
+# Anfahrt / Parken (ein bis zwei Sätze)
+anfahrt: "[z.B. Parkplätze direkt vor dem Haus. Bushaltestelle ... in 5 Minuten zu Fuß erreichbar.]"
+
+# Für das Impressum
+kammer: "[z.B. Bayerische Landeskammer der Psychologischen Psychotherapeuten und der Kinder- und Jugendlichenpsychotherapeuten (PTK Bayern)]"
+aufsichtsbehoerde: "[zuständige Aufsichtsbehörde, z.B. Landratsamt ...]"
+approbation: "[Approbation als Psychologischer Psychotherapeut, erteilt in ... (Bundesland/Staat), Jahr ...]"

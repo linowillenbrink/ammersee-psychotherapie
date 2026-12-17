@@ -1,27 +1,18 @@
-# Minimal Mistakes remote theme starter
+# Ammersee Psychotherapie – Website
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Jekyll-Seite (Minimal Mistakes), gehostet über GitHub Pages.
 
-Contains basic configuration to get you a site with:
+## Lokal ansehen
+`bundle exec jekyll serve` und dann http://localhost:4000 öffnen.
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+## Wo steht was?
+- `_data/praxis.yml` – Adresse, Telefon, E-Mail, Kammer usw. (zentral)
+- `_pages/` – Unterseiten (Über mich, Behandlungsangebot, Kosten, Kontakt, Impressum, Datenschutz)
+- `index.md` – Startseite
+- `_data/navigation.yml` – Menü oben
+- `_config.yml` – Titel, Beschreibung, Fußzeile
+- `assets/css/main.scss` – Farben und Schriftgröße
+- `assets/images/` – Fotos (`titelbild.jpg`, `portrait.jpg`, `vorschau.jpg`)
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
-
----
-
-## Troubleshooting
-
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
-
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+## Noch offene Platzhalter finden
+VSCode-Suche (Cmd+Shift+F) nach `TODO` und nach `[` in `_data/praxis.yml`.
