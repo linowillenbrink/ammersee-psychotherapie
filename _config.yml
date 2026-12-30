@@ -12,8 +12,8 @@ timezone: Europe/Berlin
 
 # TODO: Sobald die Adresse feststeht, hier eintragen (ohne / am Ende), z.B. https://ammersee-psychotherapie.de
 # Bei GitHub-Pages-Adresse ohne eigene Domain: https://BENUTZERNAME.github.io  und  baseurl: "/REPO-NAME"
-url: "https://linowillenbrink.github.io"
-baseurl: "/ammersee-psychotherapie"
+url: "https://www.ammersee-psychotherapie.de"
+baseurl: ""
 
 # Vorschaubild, wenn jemand den Link teilt (Datei: assets/images/vorschau.jpg)
 og_image: /assets/images/vorschau.jpg
